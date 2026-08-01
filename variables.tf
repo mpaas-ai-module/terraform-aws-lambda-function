@@ -25,7 +25,7 @@ variable "iam_policy_for_lambda_name" {
 # }
 variable "function_name" {
   description = "Bucket object.Should be a zip file."
-  type        = list (string)
+  type        = list(string)
 }
 # variable "lambda_policy_action" {
 #   description = "Bucket object.Should be a zip file."
@@ -36,28 +36,28 @@ variable "function_name" {
 #   type        = string
 # }
 variable "role_arn" {
-     description = "value"
-     type = string
+  description = "value"
+  type        = string
 }
 variable "timeout" {
-  type = number
+  type        = number
   description = "timeout"
 }
 
 variable "memory_size" {
-  type = number
+  type        = number
   description = "memory size for runtime"
 }
 variable "envvariables" {
   type = map(string)
-  
+
 }
 variable "image_uri" {
   type = string
-  
+
 }
 variable "package_type" {
-  type = string
+  type    = string
   default = "Image"
-  
+
 }
